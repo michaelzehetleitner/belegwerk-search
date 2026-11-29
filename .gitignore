@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.py[cod]
+/var/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+.pytest_cache/
+.ruff_cache/
+dist/
+.env
+
+# Private configuration and generated library material belong outside this checkout.
+.env.*
+profile.toml
+/data/
+/output/
+/tmp/
+/build/
+*.egg-info/
+.DS_Store
